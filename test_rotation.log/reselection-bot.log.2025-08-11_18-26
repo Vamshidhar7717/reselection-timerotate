@@ -1,0 +1,12 @@
+{"timestamp": "2025-08-11T18:25:27.447252Z", "level": "INFO", "message": "Starting Reselection Bot..."}
+{"timestamp": "2025-08-11T18:25:27.880205Z", "level": "INFO", "message": "SUCCESS"}
+{"timestamp": "2025-08-11T18:25:33.706124Z", "level": "ERROR", "message": "Bot interrupted manually with Ctrl+C (KeyboardInterrupt)"}
+{"timestamp": "2025-08-11T18:25:33.706264Z", "level": "ERROR", "message": "FAILURE"}
+{"timestamp": "2025-08-11T18:25:33.706294Z", "level": "ERROR", "message": "An error occurred: Bot stopped manually."}
+{"timestamp": "2025-08-11T18:25:33.706694Z", "level": "ERROR", "message": "Traceback (most recent call last):\n  File \"/home/orthomed2/Documents/Reselection/Reselection11_Trial_Updated.py\", line 912, in <module>\n    time.sleep(SLEEP_TIME) # sleep for 180 seconds\nKeyboardInterrupt\n"}
+{"timestamp": "2025-08-11T18:25:54.607449Z", "level": "INFO", "message": "Starting Reselection Bot..."}
+{"timestamp": "2025-08-11T18:25:55.046190Z", "level": "INFO", "message": "SUCCESS"}
+{"timestamp": "2025-08-11T18:26:52.690737Z", "level": "ERROR", "message": "Bot interrupted manually with Ctrl+C (KeyboardInterrupt)"}
+{"timestamp": "2025-08-11T18:26:52.690870Z", "level": "ERROR", "message": "FAILURE"}
+{"timestamp": "2025-08-11T18:26:52.690894Z", "level": "ERROR", "message": "An error occurred: Bot stopped manually."}
+{"timestamp": "2025-08-11T18:26:52.691188Z", "level": "ERROR", "message": "Traceback (most recent call last):\n  File \"/home/orthomed2/Documents/Reselection/Reselection11_Trial_Updated.py\", line 912, in <module>\n    time.sleep(SLEEP_TIME) # sleep for 180 seconds\nKeyboardInterrupt\n"}

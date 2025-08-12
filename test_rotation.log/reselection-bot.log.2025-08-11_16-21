@@ -1,0 +1,5 @@
+{"timestamp": "2025-08-11T16:18:43.749721Z", "level": "INFO", "message": "SUCCESS"}
+{"timestamp": "2025-08-11T16:21:00.735922Z", "level": "ERROR", "message": "Bot interrupted manually with Ctrl+C (KeyboardInterrupt)"}
+{"timestamp": "2025-08-11T16:21:00.736093Z", "level": "ERROR", "message": "FAILURE"}
+{"timestamp": "2025-08-11T16:21:00.736137Z", "level": "ERROR", "message": "An error occurred: Bot stopped manually."}
+{"timestamp": "2025-08-11T16:21:00.736511Z", "level": "ERROR", "message": "Traceback (most recent call last):\n  File \"/home/orthomed2/Documents/Reselection/Reselection11_Trial_Updated.py\", line 912, in <module>\n    time.sleep(SLEEP_TIME) # sleep for 180 seconds\nKeyboardInterrupt\n"}
